@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686776655172",
+    "project_id": "chedrauiapp",
+    "storage_bucket": "chedrauiapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686776655172:android:e0fb33967cf4bcf449cb11",
+        "android_client_info": {
+          "package_name": "com.example.chedrauiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcNpudQqTV2LUEoav31kv9h2u1djpZQQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
